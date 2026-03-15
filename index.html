@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Four Legends</title><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet"><style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#1e3c72,#2a5298,#ff512f,#dd2476);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+section{
+padding:60px 20px;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+.hero{
+padding-top:100px;
+}
+
+.names{
+font-size:18px;
+margin-top:10px;
+opacity:0.9;
+}
+
+.story{
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:10px;
+padding:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+}
+
+button{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+font-size:16px;
+background:#ffcc00;
+color:black;
+cursor:pointer;
+}
+
+button:hover{
+background:white;
+}
+
+.footer{
+margin-top:40px;
+opacity:0.8;
+font-size:14px;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:float 3s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-800px);opacity:0;}
+}
+
+</style></head><body><section class="hero"><h1>The Four Legends</h1><p class="names">
+Fahad Ozair • Md Samiullah • Md Jakaullah • Asif Ozair
+</p><p style="margin-top:20px;">
+One year of friendship, adventures, laughter and unforgettable memories.
+</p></section><section><h2>Our Story</h2><p class="story">
+Our journey started with simple conversations and small hangouts.  
+Slowly we became more than just friends — we became brothers.  
+From random chai breaks to crazy road trips, from restaurant nights to mall visits,  
+every moment turned into a beautiful memory.  
+This website is a small tribute to the amazing friendship of four brothers.
+</p></section><section><h2>The Brothers</h2><div class="cards"><div class="card">
+<h3>Fahad Ozair</h3>
+<p>The planner, emotional and always making memories.</p>
+</div><div class="card">
+<h3>Md Samiullah</h3>
+<p>The funny one who keeps everyone laughing.</p>
+</div><div class="card">
+<h3>Md Jakaullah</h3>
+<p>The calm and smart personality of the group.</p>
+</div><div class="card">
+<h3>Asif Ozair</h3>
+<p>The adventure lover who is always ready for trips.</p>
+</div></div></section><section><h2>Memory Gallery</h2><div class="gallery"><img src="https://picsum.photos/400/300?random=1">
+<img src="https://picsum.photos/400/300?random=2">
+<img src="https://picsum.photos/400/300?random=3">
+<img src="https://picsum.photos/400/300?random=4"></div><button onclick="surprise()">Click for Surprise 🎉</button>
+
+</section><section><h2>Friendship Quote</h2><p style="font-size:18px;">
+"Some friendships turn into brotherhood."
+</p><div class="footer">
+Made with ❤️ by Fahad
+</div></section><script>
+
+function surprise(){
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div")
+
+heart.className="heart"
+
+heart.innerHTML="❤️"
+
+heart.style.left=Math.random()*100+"vw"
+
+heart.style.fontSize=(Math.random()*20+15)+"px"
+
+document.body.appendChild(heart)
+
+setTimeout(()=>{
+heart.remove()
+},3000)
+
+}
+
+}
+
+</script></body>
+</html>
